@@ -157,9 +157,6 @@ html[data-bk-theme="dark"] .grain { mix-blend-mode: soft-light; opacity: .16; }
 .flora-b { width: 420px; height: 420px; right: -120px; bottom: -80px; rotate: 18deg; }
 .hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; gap: 40px; }
 .hero-copy { position: relative; z-index: 2; }
-.status { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 26px; padding: 8px 16px 8px 12px; border-radius: 999px; background: color-mix(in oklch, var(--surface) 75%, transparent); border: 1px solid var(--line); color: var(--ink-2); font-size: 14px; font-weight: 500; line-height: 1.2; animation: rise 1s var(--ease-out) .1s backwards; }
-.status-dot { position: relative; width: 9px; height: 9px; border-radius: 50%; background: var(--orange); flex: none; }
-.status-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--orange); animation: ping 2.4s var(--ease-out) infinite; }
 .hero-name { margin: 0; font-family: var(--f-display); font-weight: 500; font-size: clamp(66px, 10.2vw, 146px); line-height: .88; letter-spacing: -.035em; }
 .name-line { display: block; white-space: nowrap; }
 .name-line-2 { padding-left: .42em; font-style: italic; color: var(--l-ink); }
@@ -497,7 +494,6 @@ html[data-bk-theme="dark"] .grain { mix-blend-mode: soft-light; opacity: .16; }
 @keyframes rise { from { opacity: 0; translate: 0 26px; filter: blur(6px); } }
 @keyframes drop-in { from { opacity: 0; translate: 0 -24px; } }
 @keyframes ch-in { from { opacity: 0; translate: 0 .5em; filter: blur(12px); font-variation-settings: "wght" 900; } }
-@keyframes ping { 0% { scale: 1; opacity: .7; } 70%, 100% { scale: 3.2; opacity: 0; } }
 @keyframes rot {
   0% { opacity: 0; clip-path: inset(0 100% 0 0); filter: blur(8px); translate: 0 .12em; }
   4% { opacity: 1; clip-path: inset(0 0 0 0); filter: blur(0); translate: 0 0; }
@@ -769,7 +765,6 @@ html[data-bk-theme="dark"] .grain { mix-blend-mode: soft-light; opacity: .16; }
 <div class="wrap">
 <div class="hero-grid">
 <div class="hero-copy">
-<p class="status"><span class="status-dot" aria-hidden="true"></span>Open to onsite, hybrid &amp; remote roles</p>
 <h1 class="hero-name"><span class="sr-only">Burcu Körükcü</span><span class="name-line" aria-hidden="true"><span class="ch" style="--i: 0">B</span><span class="ch" style="--i: 1">u</span><span class="ch" style="--i: 2">r</span><span class="ch" style="--i: 3">c</span><span class="ch" style="--i: 4">u</span></span><span class="name-line name-line-2" aria-hidden="true"><span class="ch" style="--i: 5">K</span><span class="ch" style="--i: 6">ö</span><span class="ch" style="--i: 7">r</span><span class="ch" style="--i: 8">ü</span><span class="ch" style="--i: 9">k</span><span class="ch" style="--i: 10">c</span><span class="ch" style="--i: 11">ü</span></span></h1>
 <p class="hero-role"><span data-scramble="">Senior Data Engineer</span><span class="role-sep" aria-hidden="true"></span><span>Berlin, Germany</span></p>
 <p class="hero-rotator"><span aria-hidden="true">I build </span><span class="rot" aria-hidden="true"><span style="--k: 0">lakehouse platforms</span><span style="--k: 1">streaming pipelines</span><span style="--k: 2">LLM-powered data products</span><span style="--k: 3">data teams can trust</span></span><span class="sr-only">I build lakehouse platforms, streaming pipelines, LLM-powered data products and data teams can trust.</span></p>
@@ -1053,7 +1048,7 @@ html[data-bk-theme="dark"] .grain { mix-blend-mode: soft-light; opacity: .16; }
 <div class="info-card" data-reveal="" style="--delay: 180ms">
 <span class="info-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span>
 <h3>Work setup</h3>
-<ul class="info-list"><li><span>Based in</span><span>Berlin, Germany</span></li><li><span>Authorization</span><span>EU Blue Card</span></li><li><span>Open to</span><span>Onsite · hybrid · remote</span></li></ul>
+<ul class="info-list"><li><span>Based in</span><span>Berlin, Germany</span></li><li><span>Authorization</span><span>EU Blue Card</span></li></ul>
 </div>
 </div>
 </div>
@@ -1133,10 +1128,10 @@ html[data-bk-theme="dark"] .grain { mix-blend-mode: soft-light; opacity: .16; }
 <section class="sec contact" id="contact" aria-labelledby="contact-title">
 <div class="wrap">
 <div class="contact-panel" data-reveal="">
-<div class="rotor" aria-hidden="true"><svg viewBox="0 0 148 148"><defs><path id="bk-rotor-path" d="M74 74m-53 0a53 53 0 1 1 106 0a53 53 0 1 1-106 0"></path></defs><circle class="rotor-disc" cx="74" cy="74" r="72"></circle><g class="ring"><text><textPath href="#bk-rotor-path" textLength="328" lengthAdjust="spacing">OPEN TO NEW ROLES · ONSITE · HYBRID · REMOTE ·</textPath></text></g><g class="rf"><g transform="translate(74 74)"><g transform="rotate(0)"><path class="f-o" d="M0 0C-10-6-15-24-8-33C-5-37-1-35 0-31C1-35 5-37 8-33C15-24 10-6 0 0Z" transform="scale(.8)"></path></g><g transform="rotate(72)"><path class="f-l" d="M0 0C-10-6-15-24-8-33C-5-37-1-35 0-31C1-35 5-37 8-33C15-24 10-6 0 0Z" transform="scale(.8)"></path></g><g transform="rotate(144)"><path class="f-o" d="M0 0C-10-6-15-24-8-33C-5-37-1-35 0-31C1-35 5-37 8-33C15-24 10-6 0 0Z" transform="scale(.8)"></path></g><g transform="rotate(216)"><path class="f-l" d="M0 0C-10-6-15-24-8-33C-5-37-1-35 0-31C1-35 5-37 8-33C15-24 10-6 0 0Z" transform="scale(.8)"></path></g><g transform="rotate(288)"><path class="f-o" d="M0 0C-10-6-15-24-8-33C-5-37-1-35 0-31C1-35 5-37 8-33C15-24 10-6 0 0Z" transform="scale(.8)"></path></g><circle r="7" class="f-ink"></circle></g></g></svg></div>
+<div class="rotor" aria-hidden="true"><svg viewBox="0 0 148 148"><defs><path id="bk-rotor-path" d="M74 74m-53 0a53 53 0 1 1 106 0a53 53 0 1 1-106 0"></path></defs><circle class="rotor-disc" cx="74" cy="74" r="72"></circle><g class="ring"><text><textPath href="#bk-rotor-path" textLength="328" lengthAdjust="spacing">DATA ENGINEER · BERLIN · LAKEHOUSE · STREAMING ·</textPath></text></g><g class="rf"><g transform="translate(74 74)"><g transform="rotate(0)"><path class="f-o" d="M0 0C-10-6-15-24-8-33C-5-37-1-35 0-31C1-35 5-37 8-33C15-24 10-6 0 0Z" transform="scale(.8)"></path></g><g transform="rotate(72)"><path class="f-l" d="M0 0C-10-6-15-24-8-33C-5-37-1-35 0-31C1-35 5-37 8-33C15-24 10-6 0 0Z" transform="scale(.8)"></path></g><g transform="rotate(144)"><path class="f-o" d="M0 0C-10-6-15-24-8-33C-5-37-1-35 0-31C1-35 5-37 8-33C15-24 10-6 0 0Z" transform="scale(.8)"></path></g><g transform="rotate(216)"><path class="f-l" d="M0 0C-10-6-15-24-8-33C-5-37-1-35 0-31C1-35 5-37 8-33C15-24 10-6 0 0Z" transform="scale(.8)"></path></g><g transform="rotate(288)"><path class="f-o" d="M0 0C-10-6-15-24-8-33C-5-37-1-35 0-31C1-35 5-37 8-33C15-24 10-6 0 0Z" transform="scale(.8)"></path></g><circle r="7" class="f-ink"></circle></g></g></svg></div>
 <p class="eyebrow"><span class="eyebrow-num">06</span>Contact</p>
 <h2 class="contact-title" id="contact-title"><span>Let’s build data</span> <em>people can trust.</em></h2>
-<p class="contact-lede">I’m open to Data Engineer and Senior Data Engineer roles, whether onsite, hybrid or remote. I’m based in Berlin, and email is the quickest way to reach me.</p>
+<p class="contact-lede">Always happy to talk data engineering. I’m based in Berlin, and email is the quickest way to reach me.</p>
 <div class="contact-actions">
 <a class="mail-link" href="mailto:burcukoculu6@gmail.com">burcukoculu6@gmail.com</a>
 <button class="copy-btn" type="button" data-email="burcukoculu6@gmail.com" aria-label="Copy email address"><svg class="cp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="3"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span class="copy-label">Copy</span><span class="burst" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></button>
